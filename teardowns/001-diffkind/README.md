@@ -5,6 +5,8 @@
 **Product:** [Diffkind](https://diffkind.com/)  
 **Scope:** Independent public-source product and growth analysis; not a financial audit or hands-on performance benchmark.
 
+**Published article:** [Read the Diffkind teardown on Medium](https://medium.com/@ashwinpalo/beyond-product-hunt-how-diffkind-can-build-sustainable-growth-engine-e0d9d75399be) · [Connect with the author on LinkedIn](https://www.linkedin.com/in/ashwin-palo-55a6a123/)
+
 ## Executive summary
 
 Diffkind addresses a consequential class of software failures: changes in third-party APIs and incorrect integration assumptions. Its positioning, provider-specific checks, migration capability, public repository scanner and published engineering research offer several routes to developer discovery.
