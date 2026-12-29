@@ -21,7 +21,9 @@ See the [research methodology](methodology/README.md) and [Diffkind evidence reg
 
 ## Follow the research
 
-[Substack — Aswini Kumar Palo](https://aswinikumarpalo.substack.com/)
+- [Medium — Beyond Product Hunt: How Diffkind Can Build a Sustainable Growth Engine](https://medium.com/@ashwinpalo/beyond-product-hunt-how-diffkind-can-build-sustainable-growth-engine-e0d9d75399be)
+- [Substack — Aswini Kumar Palo](https://aswinikumarpalo.substack.com/)
+- [LinkedIn — Aswini Kumar Palo](https://www.linkedin.com/in/ashwin-palo-55a6a123/)
 
 ## Independence and limitations
 
